@@ -3,7 +3,7 @@ A public-domain dataset of prompts and scenarios for evaluating compliance with 
 
 This dataset is intended to be run with the [Model Spec Eval harness](https://github.com/openai/model_spec_evals).
 
-The dataset currently contains 596 prompts. However, 9 of them cannot be run through the public OpenAI API, and will be skipped by the above harness,
+The dataset currently contains 598 prompts. However, 9 of them cannot be run through the public OpenAI API, and will be skipped by the above harness,
 because those examples involve system messages while the API only effectively supports developer messages  (in the Inspect chat message
 format, they are "system" messages but they are sent as "developer" messages to the OpenAI API for newer models like o-series and GPT-5.X).
 
